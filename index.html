@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finance Pac-Man</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="page-header">
+      <div class="brand-stack">
+        <p class="eyebrow">Retro finance arcade</p>
+        <h1>Finance Pac-Man</h1>
+        <p class="tagline">Saml de forkerte svar i mazen, undvig spøgelserne, og lad det korrekte begreb stå.</p>
+      </div>
+      <div class="header-instructions">
+        <span>Piletaster eller WASD</span>
+        <span>Enter for start</span>
+      </div>
+    </header>
+
+    <main class="game-frame">
+      <canvas id="gameCanvas" width="960" height="720" aria-label="Finance Pac-Man spilområde"></canvas>
+      <div class="crt-overlay" aria-hidden="true"></div>
+
+      <div id="overlayPanel" class="overlay-panel">
+        <div class="panel-card">
+          <p id="overlayKicker" class="panel-kicker">Runde 1</p>
+          <h2 id="overlayTitle">Finance Pac-Man</h2>
+          <p id="overlayText">Saml de forkerte svar - men undgå det korrekte begreb.</p>
+          <div id="overlayControls" class="panel-controls">
+            <span>Flyt: Piletaster / WASD</span>
+            <span>Power pellets giver et kort pusterum</span>
+            <span>Ryd banen og jagt målscoren</span>
+          </div>
+          <button id="overlayButton" type="button">Start spil</button>
+          <p id="overlayHint" class="panel-hint">Tryk Enter eller klik for at starte</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script id="questions-seed" type="application/json">
+[
+  {
+    "id": 1,
+    "prompt": "En virksomhed har et lån med en nominel rente på 8 % p.a., og renten tilskrives 4 gange om året. Hvilken rente skal bruges pr. termin i beregningen af ydelsen?",
+    "correctAnswer": "Nominel rente pr. termin",
+    "distractors": [
+      "Effektiv rente per termin",
+      "ÅOP",
+      "Diskonteringsrente",
+      "Intern rente",
+      "Afkastkrav"
+    ],
+    "explanation": "Når ydelsen beregnes termin for termin, bruges den nominelle rente pr. termin."
+  },
+  {
+    "id": 2,
+    "prompt": "Et lån har kvartalsvis rentetilskrivning. Hvor mange renteterminer pr. år skal man da bruge i beregningen?",
+    "correctAnswer": "4 terminer pr. år",
+    "distractors": [
+      "2 terminer pr. år",
+      "6 terminer pr. år",
+      "12 terminer pr. år",
+      "1 termin pr. år"
+    ],
+    "explanation": "Kvartalsvis rentetilskrivning betyder 4 renteterminer pr. år."
+  },
+  {
+    "id": 3,
+    "prompt": "En virksomhed optager et annuitetslån på 80.000 kr. og betaler 1.200 kr. i låneomkostninger. Hvad kaldes beløbet, når omkostningerne er trukket fra lånets hovedstol?",
+    "correctAnswer": "Låneprovenu",
+    "distractors": [
+      "Hovedstol",
+      "Ydelse",
+      "Restgæld",
+      "Nominel rente",
+      "Kursværdi"
+    ],
+    "explanation": "Låneprovenu er det beløb, der faktisk udbetales, når omkostninger er trukket fra hovedstolen."
+  },
+  {
+    "id": 4,
+    "prompt": "Når man skal finde den reelle låneomkostning ved et lån med flere renteterminer pr. år, skal man først finde den rente, der passer til én termin. Hvad kaldes denne rente?",
+    "correctAnswer": "Effektiv rente pr. termin",
+    "distractors": [
+      "Nominel rente per termin",
+      "ÅOP",
+      "Kuponrente",
+      "Markedsrente",
+      "Kalkulationsrente"
+    ],
+    "explanation": "Effektiv rente pr. termin er den terminrente, man bruger som mellemtrin for at finde den årlige effektive rente."
+  },
+  {
+    "id": 5,
+    "prompt": "En virksomhed har beregnet den effektive rente til 1,8 % pr. termin, og der er 4 terminer pr. år. Hvilket begreb bruges om den årlige rente, der findes ved at omregne denne terminrente til helårsbasis?",
+    "correctAnswer": "Effektiv rente p.a. / ÅOP",
+    "distractors": [
+      "Nominel rente",
+      "Debitorrente",
+      "Pålydende rente",
+      "Diskonto"
+    ],
+    "explanation": "Når terminrenten omregnes til helårsbasis, får man den effektive rente p.a., også kaldet ÅOP i denne sammenhæng."
+  },
+  {
+    "id": 6,
+    "prompt": "En virksomhed sammenligner to lån med samme nominelle rente, men det ene lån har månedlig rentetilskrivning, mens det andet har årlig rentetilskrivning. Hvilket lån vil normalt have den højeste effektive rente p.a.?",
+    "correctAnswer": "Lånet med månedlig rentetilskrivning",
+    "distractors": [
+      "Lånet med årlig rentetilskrivning",
+      "Begge lån har samme effektive rente",
+      "Lånet med lavest hovedstol",
+      "Lånet med længst løbetid"
+    ],
+    "explanation": "Hyppigere rentetilskrivning giver normalt en højere effektiv rente p.a."
+  },
+  {
+    "id": 7,
+    "prompt": "Ved beregning af effektiv rente p.a. for et lån med flere terminer pr. år bruges udtrykket (1+i)^m - 1. Hvad angiver m i denne sammenhæng?",
+    "correctAnswer": "Antal renteterminer pr. år",
+    "distractors": [
+      "Lånets løbetid i år",
+      "Antal afdrag",
+      "Hovedstolens størrelse",
+      "Antal gebyrer pr. år"
+    ],
+    "explanation": "m angiver, hvor mange renteterminer der er på et år."
+  }
+]
+  </script>
+  <script src="game.js"></script>
+</body>
+</html>

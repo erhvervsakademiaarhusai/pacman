@@ -1,0 +1,89 @@
+[
+  {
+    "id": 1,
+    "prompt": "En virksomhed har et l\u00e5n med en nominel rente p\u00e5 8 % p.a., og renten tilskrives 4 gange om \u00e5ret. Hvilken rente skal bruges pr. termin i beregningen af ydelsen?",
+    "correctAnswer": "Nominel rente pr. termin",
+    "distractors": [
+      "Effektiv rente per termin",
+      "\u00c5OP",
+      "Diskonteringsrente",
+      "Intern rente",
+      "Afkastkrav"
+    ],
+    "explanation": "N\u00e5r ydelsen beregnes termin for termin, bruges den nominelle rente pr. termin."
+  },
+  {
+    "id": 2,
+    "prompt": "Et l\u00e5n har kvartalsvis rentetilskrivning. Hvor mange renteterminer pr. \u00e5r skal man da bruge i beregningen?",
+    "correctAnswer": "4 terminer pr. \u00e5r",
+    "distractors": [
+      "2 terminer pr. \u00e5r",
+      "6 terminer pr. \u00e5r",
+      "12 terminer pr. \u00e5r",
+      "1 termin pr. \u00e5r"
+    ],
+    "explanation": "Kvartalsvis rentetilskrivning betyder 4 renteterminer pr. \u00e5r."
+  },
+  {
+    "id": 3,
+    "prompt": "En virksomhed optager et annuitetsl\u00e5n p\u00e5 80.000 kr. og betaler 1.200 kr. i l\u00e5neomkostninger. Hvad kaldes bel\u00f8bet, n\u00e5r omkostningerne er trukket fra l\u00e5nets hovedstol?",
+    "correctAnswer": "L\u00e5neprovenu",
+    "distractors": [
+      "Hovedstol",
+      "Ydelse",
+      "Restg\u00e6ld",
+      "Nominel rente",
+      "Kursv\u00e6rdi"
+    ],
+    "explanation": "L\u00e5neprovenu er det bel\u00f8b, der faktisk udbetales, n\u00e5r omkostninger er trukket fra hovedstolen."
+  },
+  {
+    "id": 4,
+    "prompt": "N\u00e5r man skal finde den reelle l\u00e5neomkostning ved et l\u00e5n med flere renteterminer pr. \u00e5r, skal man f\u00f8rst finde den rente, der passer til \u00e9n termin. Hvad kaldes denne rente?",
+    "correctAnswer": "Effektiv rente pr. termin",
+    "distractors": [
+      "Nominel rente per termin",
+      "\u00c5OP",
+      "Kuponrente",
+      "Markedsrente",
+      "Kalkulationsrente"
+    ],
+    "explanation": "Effektiv rente pr. termin er den terminrente, man bruger som mellemtrin for at finde den \u00e5rlige effektive rente."
+  },
+  {
+    "id": 5,
+    "prompt": "En virksomhed har beregnet den effektive rente til 1,8 % pr. termin, og der er 4 terminer pr. \u00e5r. Hvilket begreb bruges om den \u00e5rlige rente, der findes ved at omregne denne terminrente til hel\u00e5rsbasis?",
+    "correctAnswer": "Effektiv rente p.a. / \u00c5OP",
+    "distractors": [
+      "Nominel rente",
+      "Debitorrente",
+      "P\u00e5lydende rente",
+      "Diskonto"
+    ],
+    "explanation": "N\u00e5r terminrenten omregnes til hel\u00e5rsbasis, f\u00e5r man den effektive rente p.a., ogs\u00e5 kaldet \u00c5OP i denne sammenh\u00e6ng."
+  },
+  {
+    "id": 6,
+    "prompt": "En virksomhed sammenligner to l\u00e5n med samme nominelle rente, men det ene l\u00e5n har m\u00e5nedlig rentetilskrivning, mens det andet har \u00e5rlig rentetilskrivning. Hvilket l\u00e5n vil normalt have den h\u00f8jeste effektive rente p.a.?",
+    "correctAnswer": "L\u00e5net med m\u00e5nedlig rentetilskrivning",
+    "distractors": [
+      "L\u00e5net med \u00e5rlig rentetilskrivning",
+      "Begge l\u00e5n har samme effektive rente",
+      "L\u00e5net med lavest hovedstol",
+      "L\u00e5net med l\u00e6ngst l\u00f8betid"
+    ],
+    "explanation": "Hyppigere rentetilskrivning giver normalt en h\u00f8jere effektiv rente p.a."
+  },
+  {
+    "id": 7,
+    "prompt": "Ved beregning af effektiv rente p.a. for et l\u00e5n med flere terminer pr. \u00e5r bruges udtrykket (1+i)^m - 1. Hvad angiver m i denne sammenh\u00e6ng?",
+    "correctAnswer": "Antal renteterminer pr. \u00e5r",
+    "distractors": [
+      "L\u00e5nets l\u00f8betid i \u00e5r",
+      "Antal afdrag",
+      "Hovedstolens st\u00f8rrelse",
+      "Antal gebyrer pr. \u00e5r"
+    ],
+    "explanation": "m angiver, hvor mange renteterminer der er p\u00e5 et \u00e5r."
+  }
+]
